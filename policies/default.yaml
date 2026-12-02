@@ -1,0 +1,17 @@
+version: '1.0'
+roles:
+  employee: [search_knowledge, propose_ticket]
+  analyst: [search_knowledge, propose_ticket, simulate_containment]
+  reviewer: [search_knowledge]
+tools:
+  search_knowledge:
+    arguments: [query]
+  propose_ticket:
+    arguments: [summary]
+  simulate_containment:
+    arguments: [asset]
+    approval: true
+limits:
+  max_chars: 4000
+  max_documents: 8
+  max_tools: 5

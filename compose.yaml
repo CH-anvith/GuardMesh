@@ -1,0 +1,9 @@
+services:
+  guardmesh:
+    build: .
+    ports:
+      - '127.0.0.1:8001:8001'
+    volumes:
+      - state:/state
+volumes:
+  state:
